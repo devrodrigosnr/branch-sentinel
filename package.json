@@ -3,7 +3,7 @@
   "displayName": "Branch Sentinel",
   "description": "Keep your Git branches synchronized and prevent merge problems before they happen.",
   "publisher": "rodrigosnr",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "engines": {
     "vscode": "^1.113.0"
   },
