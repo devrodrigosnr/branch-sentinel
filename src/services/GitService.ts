@@ -61,7 +61,15 @@ export class GitService implements IGitService {
 
       console.log("Behind:", behind);
 
-      return new BranchStatus(branch, remote, defaultBranch, behind);
+      return new BranchStatus(
+        branch,
+        remote,
+        defaultBranch,
+        behind,
+        fileAnalysis.currentBranchFiles,
+        fileAnalysis.defaultBranchFiles,
+        fileAnalysis.commonFiles,
+      );
     } catch (error) {
       console.error("Erro real:", error);
       return null;
